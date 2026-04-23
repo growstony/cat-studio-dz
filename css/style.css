@@ -1,0 +1,65 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  height: 100vh;
+  color: white;
+}
+.hero .navbar {
+  background: transparent;
+}
+.hero .navbar .nav-link {
+  color: white;
+}
+.hero .navbar .nav-link:hover {
+  color: #1e1e2f;
+}
+.hero .hero-content {
+  margin-top: 150px;
+}
+.hero .hero-content h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+.hero .hero-content p {
+  margin: 20px 0;
+}
+
+/* BUTTON */
+.btn-main {
+  background: #1e1e2f;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 30px;
+}
+.btn-main:hover {
+  background: black;
+}
+
+/* GALLERY */
+.gallery img {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* FORM */
+.form-section {
+  background: #f8f9fa;
+}
+
+/* FOOTER */
+footer {
+  background: #1e1e2f;
+  color: white;
+}/*# sourceMappingURL=style.css.map */
